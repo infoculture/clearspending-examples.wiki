@@ -1,5 +1,10 @@
-Данные по госсубсидиям - это база соглашений из системы электронный бюджет
+###Субсидии:
+http://subsidyapi.h5.crftr.net/v1/subsidy/
 
-* Дамп базы http://hubofdata.ru/dataset/rsbudgetgovru
-* API http://budget.gov.ru/epbs/registry/grants/data
-* Поиск http://rs.budget.gov.ru
+Получение полного субсидии по реестровому номеру соглашения (содержится в поле info.regNum):
+http://subsidyapi.h5.crftr.net/v1/subsidy/{РЕЕСТРОВЫЙ НОМЕР}
+Пример: http://subsidyapi.h5.crftr.net/v1/subsidy/06914003000
+
+##Фильтры
+*info_dateAgreem* - дата заключения соглашения (указывается диапазоном гггг-мм-дд:гггг-мм-дд)
+Пример: http://subsidyapi.h5.crftr.net/v1/subsidy/?info_dateAgreem=2017-01-01:2017-07-31
