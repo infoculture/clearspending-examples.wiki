@@ -27,17 +27,39 @@ https://api.sub.clearspending.ru/v1/receiver/{code}/
 
 # Субсидии
 
-###Источник данных
+### Источник данных
 Данные о федеральных субсидиях взяты из [Реестра соглашений](https://bit.ly/2SlJavp), публикуемого Федеральным Казначейством России в системе ЕПБС. API проекта в целом сохраняет структуру данных Реестра, однако в нее добавлены дополнительные корректирующие поля.
 
-###GET
+### GET
 Получить данные конкретного соглашения по реестровому номеру:
 https://api.sub.clearspending.ru/v1/subsidy/{regNum}/
 
 Например: https://api.sub.clearspending.ru/v1/subsidy/72516003001
 
 ### Описание фильтров
+* **info_code** Фильтр по коду вида соглашения. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_code=123
 
+|Код|Значение|
+|---|---|
+|121|Соглашения (договора), заключенные ГРБС о предоставлении субсидий из федерального бюджета|
+|123|Соглашения, заключенные ГРБС о предоставлении межбюджетных трансфертов из федерального бюджета бюджетам субъектов РФ|
+|130|Нормативно правовой акт|
+
+* **plans_kbk** Фильтр по КБК. Пример: https://api.sub.clearspending.ru/v1/subsidy/?plans_kbk=72504122210165080821
+* **info_regNum** Фильтр по реестровому номеру субсидии. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_regNum=72516003001 (Аналог запроса GET)
+* **info_sum** Фильтр по сумме субсидии. Значение передается как диапазон между минимальной и максимальной суммой в формате `минимальная_сумма:максимальная_сумма`. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_sum=10000:20000
+* **receiver_inn** Фильтр по ИНН получателя субсидии. Пример: https://api.sub.clearspending.ru/v1/subsidy/?receiver_inn=7729082090
+* **receiver_codeBudgetreg** Фильтр по реестровому коду получателя субсидии. Пример: https://api.sub.clearspending.ru/v1/subsidy/?receiver_codeBudgetreg=00100386
+* **receiver_kpp** Фильтр по КПП получателя субсидии. Имеет смысл использовать в сочетании с ИНН. Пример: https://api.sub.clearspending.ru/v1/subsidy/?receiver_inn=7729082090&receiver_kpp=772901001
+* **receiver_localAddress_regionCodeFixed** Фильтр по коду региона получателя субсидии. Пример:
+https://api.sub.clearspending.ru/v1/subsidy/?receiver_localAddress_regionCodeFixed=02
+* **grbs_kbkInput** Фильтр по коду ГРБС. Пример: https://api.sub.clearspending.ru/v1/subsidy/?grbs_kbkInput=007
+* **grbs_codeBudgetreg** Фильтр по реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/subsidy/?grbs_codeBudgetreg=00100069
+* **grbs_inn** Фильтр по реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/subsidy/?grbs_inn=7707780887
+* **grbs_kpp** Фильтр по реестровому коду распределителя. Имеет смысл использовать в сочетании с ИНН. Пример: https://api.sub.clearspending.ru/v1/subsidy/?grbs_inn=7707780887&grbs_kpp=770701001
+* **info_dateAgreem** Фильтр по дате подписания соглашения. Значение передается в формате `ГГГГ-ММ-ДД:ГГГГ-ММ-ДД`. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_dateAgreem=2015-12-31:2016-12-31
+* **info_dateUpdate** Фильтр по дате обновления. Принимает значение в формате `ГГГГ-ММ-ДД:ГГГГ-ММ-ДД`. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_dateUpdate=2018-12-01:2018-12-06
+* **info_endDate** Фильтр по дате окончания действия соглашения. Значение передается в формате `ГГГГ-ММ-ДД:ГГГГ-ММ-ДД`. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_endDate=2015-12-31:2016-12-31
 
 Документация на сайте источника
 Паспорт данных по субсидиям в ЕПБС https://bit.ly/2AiVu8J
