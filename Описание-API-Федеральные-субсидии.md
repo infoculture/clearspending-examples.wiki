@@ -71,7 +71,8 @@ https://api.sub.clearspending.ru/v1/distributor/
 * **code** Фильтрация по коду организации в Сводном реестре. Пример: https://api.sub.clearspending.ru/v1/distributor/?code=00100069
 * **inn** Фильтрация по ИНН. Пример: https://api.sub.clearspending.ru/v1/distributor/?inn=7707780887
 * **kpp** Фильтрация по КПП. Фактически имеет смысл только в сочетании с ИНН. Пример: https://api.sub.clearspending.ru/v1/distributor/?inn=7707780887&kpp=770701001
-##Получатели
+
+## Получатели
 https://api.sub.clearspending.ru/v1/receiver/
 * **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/distributor/?search=минфин
 * **regionCode** Фильтрация по коду региона получателя. Пример: https://api.sub.clearspending.ru/v1/receiver/?regionCode=02
