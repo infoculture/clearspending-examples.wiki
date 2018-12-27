@@ -12,6 +12,7 @@
     - [Добавленные поля](#org-added-fields)
     - [Фильтры для распределителей](#distributors)
     - [Фильтры для получателей](#receivers)
+* [Специальные поля](#tech-fields)
 
 <a name="quick-start"><h1>Быстрая справка</h1></a>
 **Эндпойнты**  
@@ -189,16 +190,14 @@ https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistrib
 * **inn** Фильтрация по ИНН. Пример: https://api.sub.clearspending.ru/v1/receiver/?inn=7729082090
 * **kpp** Фильтрация по КПП. Фактически имеет смысл только в сочетании с ИНН. Пример: https://api.sub.clearspending.ru/v1/receiver/?inn=7729082090&kpp=772901001
 
-
 ### Также возможны операции:
 * **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду получателя. Пример: https://api.sub.clearspending.ru/v1/receiver/?search=мгу
 * **sort** Сортировка по количеству полученных субсидий (`subsReceivedTotalCount`). По умолчанию сортировка производится по возрастанию. Для сортировки по убыванию необходимо добавить в запрос параметр `desc=True`. Примеры сортировки:  
 https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsReceivedTotalCount  
 https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsReceivedTotalCount&desc=True
 
-
-
-
-
-
-
+<a name="tech-fields"><h1>Специальные поля</h1></a>
+Эти поля присутствуют в любой выдаче проекта независимо от тематики.
+* **total** Количество записей, найденных по запросу.
+* **count** Число записей на странице.
+* **page** Номер страницы.
