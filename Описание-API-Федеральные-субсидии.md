@@ -6,7 +6,7 @@
     - [Получатели](#receivers)
 
 <a name="quick-start"><h1>Быстрая справка</h1></a>
-<a name="endpoints"><h4>Эндпойнты</h4></a>
+**Эндпойнты**  
 * Субсидии: https://api.sub.clearspending.ru/v1/subsidy/
 * Распределители: https://api.sub.clearspending.ru/v1/distributor/
 * Получатели: https://api.sub.clearspending.ru/v1/receiver/
