@@ -1,4 +1,4 @@
-<a name="contents"><h1>Разделы</h1></a>
+<a name="contents"><h1>Содержание</h1></a>
 * [Быстрая справка](#quick-start)
 * [Субсидии](#subsidies)
     - [Источник данных по субсидиям](#subs-source)
@@ -10,8 +10,8 @@
     - [Терминология](#terms)
     - [Документация на сайте источника](#org-docs)
     - [Добавленные поля](#org-added-fields)
-    - [Распределители](#distributors)
-    - [Получатели](#receivers)
+    - [Фильтры для распределителей](#distributors)
+    - [Фильтры для получателей](#receivers)
 
 <a name="quick-start"><h1>Быстрая справка</h1></a>
 **Эндпойнты**  
@@ -103,7 +103,7 @@ https://api.sub.clearspending.ru/v1/subsidy/?receiver_localAddress_regionCodeFix
 <a name="org-added-fields"><h2>Добавленные поля</h2></a>
 
 
-<a name="distributors"><h2>Распределители</h2></a>
+<a name="distributors"><h2>Фильтры для распределителей</h2></a>
 https://api.sub.clearspending.ru/v1/distributor/
 * **grbs_code** Фильтрация по коду ГРБС. Пример: https://api.sub.clearspending.ru/v1/distributor/?grbs_code=007
 * **ogrn** Фильтрация по ОГРН. Пример: https://api.sub.clearspending.ru/v1/distributor/?ogrn=1127746554320
@@ -138,7 +138,7 @@ https://api.sub.clearspending.ru/v1/distributor/
 * https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount
 * https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount&desc=True
 
-<a name="receivers"><h2>Получатели</h2></a>
+<a name="receivers"><h2>Фильтры для распределителей</h2></a>
 https://api.sub.clearspending.ru/v1/receiver/
 * **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/distributor/?search=минфин
 * **regionCode** Фильтрация по коду региона получателя. Пример: https://api.sub.clearspending.ru/v1/receiver/?regionCode=02
