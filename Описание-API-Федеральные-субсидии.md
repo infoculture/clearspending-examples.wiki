@@ -1,29 +1,30 @@
 <a name="contents"><h1>Разделы</h1></a>
-* [Быстрая справка](#quick-start)<br/>
-* [Субсидии](#subsidies)<br/>
-* [Организации](#organizations)<br/>
-    - [Распределители](#distributors)<br/>
+* [Быстрая справка](#quick-start)
+    - [Эндпойнты](#endpoints)
+    - [Получить субсидию по реестровому номеру](#get-subsidy)
+    - [Получить распределителя по реестровому коду](#get-dist)
+    - [Получить получателя по реестровому коду](#get-rec)
+* [Субсидии](#subsidies)
+* [Организации](#organizations)
+    - [Распределители](#distributors)
     - [Получатели](#receivers)
 
 <a name="quick-start"><h1>Быстрая справка</h1></a>
-### Эндпойнты
+<a name="endpoints"><h3>Эндпойнты</h3></a>
 * Субсидии: https://api.sub.clearspending.ru/v1/subsidy/
 * Распределители: https://api.sub.clearspending.ru/v1/distributor/
 * Получатели: https://api.sub.clearspending.ru/v1/receiver/
 
-### Получить субсидию по реестровому номеру
-https://api.sub.clearspending.ru/v1/subsidy/{regNum}/
-
+<a name="get-subsidy"><h3>Получить субсидию по реестровому номеру</h3></a>
+https://api.sub.clearspending.ru/v1/subsidy/{regNum}/  
 **Например**: https://api.sub.clearspending.ru/v1/subsidy/72516003001
 
-### Получить распределителя по реестровому коду
-https://api.sub.clearspending.ru/v1/distributor/{code}/
-
+<a name="get-dist"><h3>Получить распределителя по реестровому коду</h3></a>
+https://api.sub.clearspending.ru/v1/distributor/{code}/  
 **Например**: https://api.sub.clearspending.ru/v1/distributor/00100069
 
-### Получить получателя по реестровому коду
-https://api.sub.clearspending.ru/v1/receiver/{code}/
-
+<a name="get-rec"><h3>Получить получателя по реестровому коду</h3></a>
+https://api.sub.clearspending.ru/v1/receiver/{code}/  
 **Например**: https://api.sub.clearspending.ru/v1/receiver/00100386
 
 <a name="subsidies"><h1>Субсидии</h1></a>
