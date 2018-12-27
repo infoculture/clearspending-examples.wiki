@@ -166,7 +166,7 @@ https://api.sub.clearspending.ru/v1/subsidy/?sort=info.dateAgreem&desc=True
 https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount  
 https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount&desc=True
 
-<a name="receivers"><h2>Фильтры для распределителей</h2></a>
+<a name="receivers"><h2>Фильтры для получателей</h2></a>
 Адрес: https://api.sub.clearspending.ru/v1/receiver/  
 Получить данные о конкретном получателе по реестровому коду: https://api.sub.clearspending.ru/v1/receiver/{code}/  
 Например: https://api.sub.clearspending.ru/v1/receiver/00100386
