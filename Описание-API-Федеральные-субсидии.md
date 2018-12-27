@@ -121,7 +121,9 @@ https://api.sub.clearspending.ru/v1/subsidy/?receiver_localAddress_regionCodeFix
 |`subsDistributors.subsCount`|Количество субсидий, полученных от распределителя|
 
 <a name="distributors"><h2>Фильтры для распределителей</h2></a>
-https://api.sub.clearspending.ru/v1/distributor/
+Адрес: https://api.sub.clearspending.ru/v1/distributor/  
+Получить данные о конкретном распределителе по реестровому коду: https://api.sub.clearspending.ru/v1/distributor/{code}/   
+Например: https://api.sub.clearspending.ru/v1/distributor/00100069
 * **grbs_code** Фильтрация по коду ГРБС. Пример: https://api.sub.clearspending.ru/v1/distributor/?grbs_code=007
 * **ogrn** Фильтрация по ОГРН. Пример: https://api.sub.clearspending.ru/v1/distributor/?ogrn=1127746554320
 * **orgTypeCode** Фильтрация по коду типа организации. Пример: https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03
@@ -156,7 +158,9 @@ https://api.sub.clearspending.ru/v1/distributor/
 * https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount&desc=True
 
 <a name="receivers"><h2>Фильтры для распределителей</h2></a>
-https://api.sub.clearspending.ru/v1/receiver/
+Адрес: https://api.sub.clearspending.ru/v1/receiver/  
+Получить данные о конкретном получателе по реестровому коду: https://api.sub.clearspending.ru/v1/receiver/{code}/  
+Например: https://api.sub.clearspending.ru/v1/receiver/00100386
 * **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/distributor/?search=минфин
 * **regionCode** Фильтрация по коду региона получателя. Пример: https://api.sub.clearspending.ru/v1/receiver/?regionCode=02
 * **ogrn** Фильтрация по ОГРН. Пример: https://api.sub.clearspending.ru/v1/receiver/?ogrn=1037700258694
