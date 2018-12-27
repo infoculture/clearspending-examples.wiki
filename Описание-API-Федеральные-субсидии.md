@@ -161,9 +161,9 @@ https://api.sub.clearspending.ru/v1/subsidy/?sort=info.dateAgreem&desc=True
 |subsDistributedTotalSum|Сумма распределенных субсидий|
 |subsReceivedTotalCount|Количество полученных субсидий|
 
-Примеры сортировки:
-* https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount
-* https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount&desc=True
+Примеры сортировки:  
+https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount  
+https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount&desc=True
 
 <a name="receivers"><h2>Фильтры для распределителей</h2></a>
 Адрес: https://api.sub.clearspending.ru/v1/receiver/  
@@ -192,11 +192,9 @@ https://api.sub.clearspending.ru/v1/subsidy/?sort=info.dateAgreem&desc=True
 
 ### Также возможны операции:
 * **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду получателя. Пример: https://api.sub.clearspending.ru/v1/receiver/?search=мгу
-* **sort** Сортировка по количеству полученных субсидий (`subsReceivedTotalCount`). По умолчанию сортировка производится по возрастанию. Для сортировки по убыванию необходимо добавить в запрос параметр `desc=True`.
-
-Примеры сортировки:
-* https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsReceivedTotalCount
-* https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsReceivedTotalCount&desc=True
+* **sort** Сортировка по количеству полученных субсидий (`subsReceivedTotalCount`). По умолчанию сортировка производится по возрастанию. Для сортировки по убыванию необходимо добавить в запрос параметр `desc=True`. Примеры сортировки:  
+https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsReceivedTotalCount  
+https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsReceivedTotalCount&desc=True
 
 
 
