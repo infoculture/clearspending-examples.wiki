@@ -1,15 +1,9 @@
 <a name="contents"><h1>Разделы</h1></a>
-<ul>
-	<li><a href="#quick-start">Быстрая справка</a></li>
-	<li><a href="#subsidies">Субсидии</a></li>
-	<li><a href="#organizations">Организации</a></li>
-	<li>
-		<ul>
-			<li><a href="#distributors">Распределители</a></li>
-			<li><a href="#receivers">Получатели</a></li>
-		</ul>
-	</li>
-</ul>
+[Быстрая справка](#quick-start)<br/>
+[Субсидии](#subsidies)<br/>
+[Организации](#organizations)<br/>
+    [Распределители](#distributors)<br/>
+    [Получатели](#receivers)
 
 <a name="quick-start"><h1>Быстрая справка</h1></a>
 ### Эндпойнты
