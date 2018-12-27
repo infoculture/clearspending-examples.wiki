@@ -110,12 +110,12 @@ https://api.sub.clearspending.ru/v1/receiver/
 
 
 ### Возможны операции:
-* **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/distributor/?search=минфин
+* **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду получателя. Пример: https://api.sub.clearspending.ru/v1/receiver/?search=мгу
 * **sort** Сортировка по количеству полученных субсидий (`subsReceivedTotalCount`). По умолчанию сортировка производится по возрастанию. Для сортировки по убыванию необходимо добавить в запрос параметр `desc=True`.
 
 Примеры сортировки:
-* https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsDistributedTotalCount
-* https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsDistributedTotalCount&desc=True
+* https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsReceivedTotalCount
+* https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsReceivedTotalCount&desc=True
 
 
 
