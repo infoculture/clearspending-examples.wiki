@@ -1,14 +1,22 @@
 # Быстрая справка
+### Эндпойнты
+* Субсидии: https://api.sub.clearspending.ru/v1/subsidy/
+* Распределители: https://api.sub.clearspending.ru/v1/distributor/
+* Получатели: https://api.sub.clearspending.ru/v1/receiver/
+
 ### Получить субсидию по реестровому номеру
 https://api.sub.clearspending.ru/v1/subsidy/{regNum}/
+
 **Например**: https://api.sub.clearspending.ru/v1/subsidy/72516003001
 
 ### Получить распределителя по реестровому коду
 https://api.sub.clearspending.ru/v1/distributor/{code}/
+
 **Например**: https://api.sub.clearspending.ru/v1/distributor/00100069
 
 ### Получить получателя по реестровому коду
 https://api.sub.clearspending.ru/v1/receiver/{code}/
+
 **Например**: https://api.sub.clearspending.ru/v1/receiver/00100386
 
 # Субсидии
