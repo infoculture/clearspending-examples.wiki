@@ -102,6 +102,23 @@ https://api.sub.clearspending.ru/v1/subsidy/?receiver_localAddress_regionCodeFix
 
 <a name="org-added-fields"><h2>Добавленные поля</h2></a>
 
+|Поле|Значение|
+|---|---|
+|`subsReceivedTotalCount`|Количество субсидидий, полученных организацией|
+|`subsDistributedTotalCount`|Количество субсидидий, распределенных организацией|
+|`subsDistributedTotalSum`|Сумма субсидидий, распределенных организацией|
+|`subsReceivers`|Информация о получателях субсидий, распределенных организацией|
+|`subsReceivers.codeReestr`|Реестровый код получателя|
+|`subsReceivers.fullName`|Наименование получателя|
+|`subsReceivers.inn`|ИНН получателя|
+|`subsReceivers.kpp`|КПП получателя|
+|`subsReceivers.subsCount`|Количество соглашений о субсидях, заключенных с получателем|
+|`subsDistributors`|Информация о распределителях, от которых организация получала субсидии|
+|`subsDistributors.codeReestr`|Реестровый код распределителя|
+|`subsDistributors.fullName`|Наименование распределителя|
+|`subsDistributors.inn`|ИНН распределителя|
+|`subsDistributors.kpp`|КПП распределителя|
+|`subsDistributors.subsCount`|Количество субсидий, полученных от распределителя|
 
 <a name="distributors"><h2>Фильтры для распределителей</h2></a>
 https://api.sub.clearspending.ru/v1/distributor/
