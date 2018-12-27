@@ -66,6 +66,14 @@ https://api.sub.clearspending.ru/v1/subsidy/?receiver_localAddress_regionCodeFix
 * **info_dateUpdate** Фильтр по дате обновления. Принимает значение в формате `ГГГГ-ММ-ДД:ГГГГ-ММ-ДД`. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_dateUpdate=2018-12-01:2018-12-06
 * **info_endDate** Фильтр по дате окончания действия соглашения. Значение передается в формате `ГГГГ-ММ-ДД:ГГГГ-ММ-ДД`. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_endDate=2015-12-31:2016-12-31
 
+### Также возможны операции:
+* **search** Полнотекстовый поиск по наименованию распределителя, наименованию получателя или реестровому номеру субсидии. Пример: 
+https://api.sub.clearspending.ru/v1/subsidy/?search=росатом
+* **sort** Сортировка выдачи по полям: `info.dateAgreem`, `info.dateUpdate`, `info.sum`. Для сортировки по убыванию необходимо добавить в запрос параметр `desc=True`.
+Примеры сортировки:  
+https://api.sub.clearspending.ru/v1/subsidy/?sort=info.dateAgreem  
+https://api.sub.clearspending.ru/v1/subsidy/?sort=info.dateAgreem&desc=True
+
 <a name="subs-docs"><h2>Документация к структуре данных</h2></a>
 С документацией по структуре данных и значениям полей в выдаче можно ознакомиться на сайте публикатора в [Паспорте данных по субсидиям](https://bit.ly/2AiVu8J). Основная часть структуры исходных данных, а также названия исходных полей сохранены и в этом проекте.
 
@@ -143,7 +151,7 @@ https://api.sub.clearspending.ru/v1/subsidy/?receiver_localAddress_regionCodeFix
 * **inn** Фильтрация по ИНН. Пример: https://api.sub.clearspending.ru/v1/distributor/?inn=7707780887
 * **kpp** Фильтрация по КПП. Фактически имеет смысл только в сочетании с ИНН. Пример: https://api.sub.clearspending.ru/v1/distributor/?inn=7707780887&kpp=770701001
 
-### Возможны операции:
+### Также возможны операции:
 * **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/distributor/?search=минфин
 * **sort** Сортировка по количеству и сумме распределенных и полученных субсидий. По умолчанию сортировка производится по возрастанию. Для сортировки по убыванию необходимо добавить в запрос параметр `desc=True`.
 
@@ -182,7 +190,7 @@ https://api.sub.clearspending.ru/v1/subsidy/?receiver_localAddress_regionCodeFix
 * **kpp** Фильтрация по КПП. Фактически имеет смысл только в сочетании с ИНН. Пример: https://api.sub.clearspending.ru/v1/receiver/?inn=7729082090&kpp=772901001
 
 
-### Возможны операции:
+### Также возможны операции:
 * **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду получателя. Пример: https://api.sub.clearspending.ru/v1/receiver/?search=мгу
 * **sort** Сортировка по количеству полученных субсидий (`subsReceivedTotalCount`). По умолчанию сортировка производится по возрастанию. Для сортировки по убыванию необходимо добавить в запрос параметр `desc=True`.
 
