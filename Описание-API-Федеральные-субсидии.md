@@ -1,8 +1,9 @@
 <a name="contents"><h1>Разделы</h1></a>
 [Быстрая справка](quick-start)<br/>
 [Субсидии](subsidies)<br/>
-[Распределители](distributors)<br/>
-[Получатели](receivers)
+[Организации](organizations)<br/>
+- [Распределители](distributors)<br/>
+- [Получатели](receivers)
 
 <a name="quick-start"><h1>Быстрая справка</h1></a>
 ### Эндпойнты
