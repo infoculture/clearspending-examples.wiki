@@ -72,14 +72,7 @@ https://api.sub.clearspending.ru/v1/distributor/
 * **inn** Фильтрация по ИНН. Пример: https://api.sub.clearspending.ru/v1/distributor/?inn=7707780887
 * **kpp** Фильтрация по КПП. Фактически имеет смысл только в сочетании с ИНН. Пример: https://api.sub.clearspending.ru/v1/distributor/?inn=7707780887&kpp=770701001
 
-## Получатели
-https://api.sub.clearspending.ru/v1/receiver/
-* **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/distributor/?search=минфин
-* **regionCode** Фильтрация по коду региона получателя. Пример: https://api.sub.clearspending.ru/v1/receiver/?regionCode=02
-* **ogrn** Фильтрация по ОГРН. Пример: https://api.sub.clearspending.ru/v1/receiver/?ogrn=1037700258694
-* **orgTypeCode** Фильтрация по коду типа организации. Пример: https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03
-
-Возможны операции:
+### Возможны операции:
 * **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/distributor/?search=минфин
 * **sort** Сортировка по количеству и сумме распределенных и полученных субсидий. По умолчанию сортировка производится по возрастанию. Для сортировки по убыванию необходимо добавить в запрос параметр `desc=True`.
 
@@ -92,6 +85,13 @@ https://api.sub.clearspending.ru/v1/receiver/
 Примеры сортировки:
 * https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount
 * https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistributedTotalCount&desc=True
+
+## Получатели
+https://api.sub.clearspending.ru/v1/receiver/
+* **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/distributor/?search=минфин
+* **regionCode** Фильтрация по коду региона получателя. Пример: https://api.sub.clearspending.ru/v1/receiver/?regionCode=02
+* **ogrn** Фильтрация по ОГРН. Пример: https://api.sub.clearspending.ru/v1/receiver/?ogrn=1037700258694
+* **orgTypeCode** Фильтрация по коду типа организации. Пример: https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03
 
 |Код|Значение|
 |---|---|
