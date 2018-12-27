@@ -109,6 +109,13 @@ https://api.sub.clearspending.ru/v1/receiver/
 * **kpp** Фильтрация по КПП. Фактически имеет смысл только в сочетании с ИНН. Пример: https://api.sub.clearspending.ru/v1/receiver/?inn=7729082090&kpp=772901001
 
 
+### Возможны операции:
+* **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/distributor/?search=минфин
+* **sort** Сортировка по количеству полученных субсидий (`subsReceivedTotalCount`). По умолчанию сортировка производится по возрастанию. Для сортировки по убыванию необходимо добавить в запрос параметр `desc=True`.
+
+Примеры сортировки:
+* https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsDistributedTotalCount
+* https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03&sort=subsDistributedTotalCount&desc=True
 
 
 
