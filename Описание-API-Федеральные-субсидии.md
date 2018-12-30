@@ -171,7 +171,6 @@ https://api.sub.clearspending.ru/v1/distributor/?orgTypeCode=03&sort=subsDistrib
 Адрес: https://api.sub.clearspending.ru/v1/receiver/  
 Получить данные о конкретном получателе по реестровому коду: https://api.sub.clearspending.ru/v1/receiver/{code}/  
 Например: https://api.sub.clearspending.ru/v1/receiver/00100386
-* **search** Полнотекстовый поиск по наименованию, ИНН или реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/distributor/?search=минфин
 * **regionCode** Фильтрация по коду региона получателя. Пример: https://api.sub.clearspending.ru/v1/receiver/?regionCode=02
 * **ogrn** Фильтрация по ОГРН. Пример: https://api.sub.clearspending.ru/v1/receiver/?ogrn=1037700258694
 * **orgTypeCode** Фильтрация по коду типа организации. Пример: https://api.sub.clearspending.ru/v1/receiver/?orgTypeCode=03
