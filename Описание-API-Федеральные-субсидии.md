@@ -61,8 +61,8 @@ https://api.sub.clearspending.ru/v1/subsidy/{regNum}/
 https://api.sub.clearspending.ru/v1/subsidy/?receiver_localAddress_regionCodeFixed=02
 * **grbs_kbkInput** Фильтр по коду ГРБС. Пример: https://api.sub.clearspending.ru/v1/subsidy/?grbs_kbkInput=007
 * **grbs_codeBudgetreg** Фильтр по реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/subsidy/?grbs_codeBudgetreg=00100069
-* **grbs_inn** Фильтр по реестровому коду распределителя. Пример: https://api.sub.clearspending.ru/v1/subsidy/?grbs_inn=7707780887
-* **grbs_kpp** Фильтр по реестровому коду распределителя. Имеет смысл использовать в сочетании с ИНН. Пример: https://api.sub.clearspending.ru/v1/subsidy/?grbs_inn=7707780887&grbs_kpp=770701001
+* **grbs_inn** Фильтр по ИНН распределителя. Пример: https://api.sub.clearspending.ru/v1/subsidy/?grbs_inn=7707780887
+* **grbs_kpp** Фильтр по КПП распределителя. Имеет смысл использовать в сочетании с ИНН. Пример: https://api.sub.clearspending.ru/v1/subsidy/?grbs_inn=7707780887&grbs_kpp=770701001
 * **info_dateAgreem** Фильтр по дате подписания соглашения. Значение передается в формате `ГГГГ-ММ-ДД:ГГГГ-ММ-ДД`. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_dateAgreem=2015-12-31:2016-12-31
 * **info_dateUpdate** Фильтр по дате обновления. Принимает значение в формате `ГГГГ-ММ-ДД:ГГГГ-ММ-ДД`. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_dateUpdate=2018-12-01:2018-12-06
 * **info_endDate** Фильтр по дате окончания действия соглашения. Значение передается в формате `ГГГГ-ММ-ДД:ГГГГ-ММ-ДД`. Пример: https://api.sub.clearspending.ru/v1/subsidy/?info_endDate=2015-12-31:2016-12-31
